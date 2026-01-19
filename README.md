@@ -16,13 +16,13 @@ This repository includes logic design files for:
 - Final Output gives corrected 4-bit BCD plus any carry to the next digit.
 
 # Contents
-├── 4bitadder.asc           # 4-bit binary adder circuit
-├── BCDadder.asc            # BCD adder design
-├── FAdder.asc              # Full adder component
-├── FULLADDER.asc           # Another full adder module
-├── MUx4.asc                # 4-input multiplexer block
-├── BCDadder.log/.raw       # Simulator output/log files
-└── README.md               # This document
+├── 4bitadder.asc           # 4-bit binary adder circuit <br>
+├── BCDadder.asc            # BCD adder design <br>
+├── FAdder.asc              # Full adder component <br>
+├── FULLADDER.asc           # Another full adder module <br>
+├── MUx4.asc                # 4-input multiplexer block <br>
+├── BCDadder.log/.raw       # Simulator output/log files <br>
+└── README.md               # This document <br>
 
 # What is a BCD Adder?
 
